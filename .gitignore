@@ -1,31 +1,91 @@
-# Dependencies
+# ===========================
+# Node.js
+# ===========================
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
-# Build output
+# Build folders
 dist/
+build/
 
-# Environment files
+# ===========================
+# Environment Variables
+# ===========================
 .env
-.env.local
+.env.*
+!.env.example
 
-# VS Code
-.vscode/
-
-# macOS
-.DS_Store
-
-# Bolt AI
-.bolt/
-
-# Python cache
+# ===========================
+# Python
+# ===========================
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
 
-# Python virtual environments
+# Virtual Environments
 venv/
 .venv/
-# Log files
-*.log
+env/
+ENV/
 
-# Face recognition dataset
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+
+# ===========================
+# IDE Files
+# ===========================
+.vscode/
+.idea/
+*.swp
+
+# ===========================
+# Operating System Files
+# ===========================
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Bolt AI
+# ===========================
+.bolt/
+
+# ===========================
+# Face Recognition Dataset
+# ===========================
 backend/dataset/
+
+# ===========================
+# Trained AI Models
+# ===========================
+backend/app/ml/models/*.pkl
+backend/app/ml/models/*.yml
+
+# ===========================
+# Database
+# ===========================
+*.db
+*.sqlite
+*.sqlite3
+
+# ===========================
+# Temporary Files
+# ===========================
+*.tmp
+*.temp
+
+# ===========================
+# Coverage
+# ===========================
+coverage/
+.coverage
+htmlcov/
